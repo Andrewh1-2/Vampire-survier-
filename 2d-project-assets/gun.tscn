@@ -8,6 +8,8 @@ radius = 1421.0352
 
 [node name="GUN" type="Area2D" unique_id=517132067]
 position = Vector2(-24, -14)
+collision_layer = 0
+collision_mask = 2
 script = ExtResource("1_dk5gl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=836985808]
@@ -20,4 +22,5 @@ shape = SubResource("CircleShape2D_dk5gl")
 position = Vector2(107, 2)
 texture = ExtResource("1_vk1bi")
 
-[node name="Marker2D" type="Marker2D" parent="weapondpivot/Pistol" unique_id=797790886]
+[node name="shootingPoint" type="Marker2D" parent="weapondpivot/Pistol" unique_id=797790886]
+unique_name_in_owner = true
