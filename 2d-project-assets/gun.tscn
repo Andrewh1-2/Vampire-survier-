@@ -7,7 +7,6 @@
 radius = 1421.0352
 
 [node name="GUN" type="Area2D" unique_id=517132067]
-position = Vector2(-24, -14)
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("1_dk5gl")
@@ -22,5 +21,11 @@ shape = SubResource("CircleShape2D_dk5gl")
 position = Vector2(107, 2)
 texture = ExtResource("1_vk1bi")
 
-[node name="shootingPoint" type="Marker2D" parent="weapondpivot/Pistol" unique_id=797790886]
+[node name="ShootingPoint" type="Marker2D" parent="weapondpivot/Pistol" unique_id=797790886]
 unique_name_in_owner = true
+
+[node name="Timer" type="Timer" parent="." unique_id=99218249]
+wait_time = 0.3
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

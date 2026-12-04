@@ -1,1 +1,5 @@
+res://gun.gd
 res://gun.tscn
+res://bullet.tscn
+res://mob.tscn
+res://mob.gd
